@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: azure;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 2em;
+}
+
+
+.caja {
+    color: white;
+    padding-bottom: 1%;
+    margin-top: 2%;
+    padding-left: 5%;
+    padding-right: 50%;
+    background-color: #405972;
+    border-radius: 2em;
+    width: 40em;
+  
+}
+
+fieldset {
+    width: 15em;
+    margin: 1em;
+    padding: 1em;
+    background-color: #333;
+}
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio (Celia)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Mi Portafolio Personal</h1>
+        <nav>
+            <a href="#sobre-mi">Sobre Mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>Me gusta realizar páginas como estas</p>
+            <h3>Como esto:</h3>
+            <div class="caja">
+                <h4>Formulario 1: </h4>
+                <fieldset>
+                    <legend>Datos obligatorios</legend>
+                    <label for="nmb">Nombre:</label><br />
+                    <input type="text" name="nmb" /><br />
+                    <label for="apll">Apellidos:</label><br />
+                    <input type="text" name="apll" /><br />
+                    <p>¿Tienes vehículo propio?</p>
+                    <input id="botonSI" type="radio" name="sino" value="Si" />
+                    <label for="botonSI">SI</label><br />
+                    <input id="botonNO" type="radio" name="sino" value="No" checked />
+                    <label for="botonNO">NO</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Lenguaje favorito</legend>
+                    <p>Selecionamos tus lenguajes de marcas favoritos:</p>
+                    <input type="checkbox" name="lenguajes" value="XML" />
+                    <label for="lenguajes">XML</label><br />
+                    <input type="checkbox" name="lenguajes" value="HTML" />
+                    <label for="lenguajes">HTML</label><br />
+                    <input type="checkbox" name="lenguajes" value="Marckdown" />
+                    <label for="lenguajes">Marckdown</label><br />
+                </fieldset>
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <label for="email">Introcuce tu email:</label>
+                    <input type="email" name="email" placeholder="ejemplo@gmail.com" /><br />
+                    <label for="barra">¿Cuantas ganas tienes de aprender?</label>
+                    <input type="range" name="barra" /><br />
+                    <label for="color">Y tu color favorito:</label>
+                    <input type="color" name="color" /><br />
+                    <p> <label>Sube una imagen:</label> <input type="file" /><br /></p>
+                </fieldset>
+                <input type="submit" value="Aceptar" />
+                <input type="reset" value="resetear" /><br />
+                </button>
+            </div>
+        </section>
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <p>Próximamente...</p>
+            <p>Realizaré proyectos tochos</p>
+            <dd>-Como por ejemplo un videojuego con js y lo que aprenda en este curso a modo de entrenamiento-</dd>
+        </section>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="caja" style="width: 40em;">
+                <form>
+                    <fieldset>
+                        <legend>Contacto</legend>
+                        <label for="nmb">Nombre:</label><br />
+                        <input type="text" name="nmb" required /><br />
+                        <label for="apll" required>Apellidos:</label><br />
+                        <input type="text" name="apll" required /><br />
+                        <label for="email">Introcuce tu email:</label>
+                        <input type="email" name="email" required placeholder="ejemplo@gmail.com" /><br />
+                        <label for="email">Comentario opcional:</label>
+                        <textarea></textarea>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Mi Portafolio(No lo copies)</p>
+    </footer>
+</body>
+
+</html>
